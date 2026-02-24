@@ -1,0 +1,217 @@
+/* =========================
+   VARIABLES GLOBALES
+========================= */
+:root {
+  --verde-principal: #1faa00;
+  --verde-oscuro: #0b5e0b;
+  --blanco: #ffffff;
+  --gris-fondo: #f2f2f2;
+  --gris-texto: #222;
+  --gris-input: #e6f3e6;
+  --rojo-error: #d32f2f;
+
+  --fuente-principal: 'Arial', sans-serif;
+}
+
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  font-family: var('Arial');
+  background-color: var(--gris-fondo);
+  color: var(#222);
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+.page-container {
+    position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   TARJETA / FORMULARIO
+========================= */
+.card {
+  background-color: var(#1faa00);
+  width: 360px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  
+}
+
+.logo-container img {
+  max-width: 220px;              /* ajusta según tu logo */
+  height: auto;
+
+  border: 2px solid #009E0F;
+  border-radius: 15px;
+  padding: 6px;                 /* espacio entre borde y logo */
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  background: #fff;              /* evita transparencias raras */
+}
+
+
+
+/* =========================
+   TITULOS
+========================= */
+.titulo {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid var(#1faa00);
+  background-color: var(--gris-input);
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(#0b5e0b);
+}
+
+/* =========================
+   BOTONES
+========================= */
+.btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #0a8f08;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+   border: 2px solid #000000;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  align-content: center;
+}
+
+.btn-primary:hover {
+  background-color: var(#0b5e0b);
+}
+
+.btn-secondary {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #0a8f08;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  font-size: 16px;
+  cursor: pointer;
+   border: 2px solid #000000;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  align-content: center;
+}
+
+/* =========================
+   ERRORES FORMULARIO
+========================= */
+.error {
+
+  color: #d32f2f;        /* rojo visible y profesional */
+  font-size: 14px;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: var(#0b5e0b);
+}
+
+/* BOTON CERRAR*/
+.btn-cerrar {
+
+  top: 15px;
+  right: 15px;              /* usa right si lo quieres a la derecha */
+
+  width: 28px;
+  height: 28px;
+
+  background-color: #009E0F;
+  color: white;
+
+  border: none;
+  border-radius: 50%;
+
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 28px;
+  text-align: center;
+
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.opcion-label {
+
+  align-items: center;
+  gap: 2px;            /* espacio entre check y texto */
+  font-size: 12px;
+  cursor: pointer;
+}
