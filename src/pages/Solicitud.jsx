@@ -207,13 +207,15 @@ const Solicitud = () => {
         )}
 
         {tipo === "VISITA_TECNICA" && (
-          <div>
-            <p>En tu flujo, aquí normalmente iría el formulario de visita técnica.</p>
+           <div>
+          <h3>Datos de la visita técnica</h3>
 
-            <button className="btn btn-primary" onClick={enviarSolicitud}>
-              Continuar
-            </button>
-          </div>
+          <label>Fecha: <input type="date" /></label><br />
+          <label>Hora: <input type="time" /></label><br />
+          <label>Dirección: <input type="text" /></label><br /><br />
+
+          <button className="btn btn-primary">Agendar Visita</button>
+        </div>
         )}
       </div>
     </div>
